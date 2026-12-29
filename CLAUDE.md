@@ -14,3 +14,16 @@ Single static file: `index.html` (CSS and JS inline, no build step). `logo.png` 
 ## Git / commits
 
 **Never add any Claude or Anthropic attribution anywhere in this repository.** No "Generated with Claude Code" lines, no `Co-Authored-By: Claude ...` trailers, no mention of AI assistance in commit messages, file contents, or anywhere else. Commits should read as if written entirely by the project owner.
+
+**Repo:** public GitHub repo `DanielContrerasCh/mac-ingenieria-landing`, remote `origin`.
+
+**Branch model:** this is a single small landing page, not a team project, so keep it simple:
+- `main` — stable, only what's actually live/shippable.
+- One ongoing working branch, `feat/no-ref_landing-mac-ingenieria` — day-to-day work happens here, merged back into `main` when a change is ready (via PR). Don't spin up a new branch for every small edit; only branch again if a change is big/risky enough to isolate, or `main` needs a hotfix.
+
+**Branch naming convention** (when a new branch is actually needed): `type/REF_short-kebab-description`
+- `type`: `feat`, `bugfix`, etc.
+- `REF`: a ticket/issue reference if one exists, otherwise literally `no-ref`.
+- Underscores `_` separate the type/ref/description segments; hyphens `-` separate words inside the description. No spaces, no special characters.
+- This is a solo project, so the convention's "author initials" segment is skipped — don't add one.
+- Examples from the convention this project follows: `feat/FPS_US-27_cifrado-JWT`, `bugfix/MGH_no-ref_corregir-navbar` (those two use initials because they're from a team context; here, skip straight to `type/REF_description`, e.g. `feat/no-ref_landing-mac-ingenieria`).
