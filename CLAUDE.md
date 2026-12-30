@@ -1,6 +1,8 @@
 # MAC Ingeniería — landing page
 
-Single static file: `index.html` (CSS and JS inline, no build step). `logo.png` is the real shop logo. `1.png`–`6.png` are reference screenshots of an old draft, kept for history only — not used by the page.
+**Before starting any work, read `recap.md`** in this same folder (it is gitignored, local only) for a working log of what's been done and where things were left off. Keep it updated as work progresses.
+
+Single static file: `index.html` (CSS and JS inline, no build step). `logo.png` is the real shop logo. `1.png`–`6.png` are reference screenshots of an old draft, kept locally for history only — not used by the page and not committed to the repo (gitignored).
 
 ## Design preferences (from direct client feedback)
 
